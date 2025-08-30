@@ -211,6 +211,9 @@ text-align: center;
     gap: 25px;
     border: none;
 
+    border-radius: 20px;
+    background-color: transparent;
+
   
 }
 
